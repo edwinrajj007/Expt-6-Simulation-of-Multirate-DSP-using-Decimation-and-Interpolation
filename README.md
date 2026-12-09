@@ -2,7 +2,7 @@
 
 # AIM: 
 
-# To perform and verify Multirate-DSP-using-Decimation-and-Interpolation.
+To perform and verify Multirate-DSP-using-Decimation-and-Interpolation.
 
 # APPARATUS REQUIRED: 
 PC installed with SCILAB. 
